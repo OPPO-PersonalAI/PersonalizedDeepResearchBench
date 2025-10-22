@@ -3,7 +3,7 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/Code_License-Apache%202.0-blue" alt="license"></a>
 <a href="https://arxiv.org/abs/2509.25106" target="_blank"><img src=https://img.shields.io/badge/arXiv-b5212f.svg?logo=arxiv></a>
 <a href="https://huggingface.co/papers/2509.25106" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF%20Paper-blue?color=8A2BE2" alt="Hugging Face Paper"></a>
-<a href="" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF%20Dataset-blue?color=00A651" alt="Hugging Face Dataset"></a>
+<a href="https://huggingface.co/datasets/PersonalAILab/PersonalizedDeepResearchBench" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF%20Dataset-blue?color=00A651" alt="Hugging Face Dataset"></a>
 
 </div>
 
